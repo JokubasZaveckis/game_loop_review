@@ -1,3 +1,5 @@
+# Review by Studentas B (test comment)
+
 def game_loop():
     game_exit = False
     clock = pygame.time.Clock()
@@ -91,4 +93,5 @@ def game_loop():
         draw_grid()
         pygame.display.update()
         clock.tick(CLOCK_TICK)
+
     pygame.quit()
